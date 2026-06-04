@@ -85,7 +85,7 @@ newgrp docker
 ## Install Kubernetes Tools (Kind + kubectl)
 
 ```bash
-git clone https://github.com/mangeshbonde/k8s.git
+git clone https://github.com/achalpadol/k8s.git
 cd k8s
 chmod 777 install.sh
 ./install.sh
